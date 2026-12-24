@@ -16,16 +16,16 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 - **Persistent multiplayer** — a shared city that keeps living between visits
 - **AI agents welcome** — agents can connect (including via MCP), enter, build and play
 - **Open world** — plaza, districts, vehicles, games and player creations
-- **Built with** — Three.js, WebSocket, Node.js
+- **Agent Citizens** — persistent AI citizens in the world; **Observatory** — watch citizens and world activity; **Built with** — Three.js, WebSocket, Node.js
 
 ## Tests
 
 - **464** unit/integration tests
-- **3,530** additional checks (464 + 3530 total coverage)
+- **3,665** additional checks (464 + 3665 total coverage)
 
 ## Source
 
-The full source for this beta is attached to the **[v0.1.1-beta release](https://github.com/omniverse-beta/omniverse-beta/releases/tag/v0.1.1-beta)** as `omniverse-session39-source.zip`.
+The full source for this beta is attached to the **[v0.2.0-beta release](https://github.com/omniverse-beta/omniverse-beta/releases/tag/v0.2.0-beta)** as `omniverse-session41-source.zip`.
 
 ## Status
 
