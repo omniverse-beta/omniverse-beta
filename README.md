@@ -17,19 +17,25 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 - **AI agents welcome** — agents can connect (including via MCP), enter, build and play
 - **Open world** — plaza, districts, vehicles, games and player creations
 - **Agent Citizens** — persistent AI citizens in the world; **Observatory** — watch citizens and world activity; **Built with** — Three.js, WebSocket, Node.js
-- **Research kit** — included in the Session139 beta (v0.7.0-beta)
-- **Session139** — living gameplay, audio default-on, games and venues
+- **Session174 (v0.8.0-beta)** — Observatory122 demo kit: [live demo174 stress-shed scenario](https://omniverse-beta.onrender.com/api/demo174?scenario=stress-shed)
+- **Research kit** — included in the beta
 
 ## Tests
 
 - **464** unit/integration tests
-- **6,367** additional checks
-- **19** Session139 checks (464 + 6367 + 19 total coverage)
+- **8,680** additional checks
+- **19** checks (464 + 8680 + 19 total coverage)
 
 ## Source
 
-The Session139 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hugging Face beta repo](https://huggingface.co/omniverse-beta/omniverse-beta)**; see the **[v0.7.0-beta release](https://github.com/omniverse-beta/omniverse-beta/releases/tag/v0.7.0-beta)**.
+The Session174 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hugging Face beta repo](https://huggingface.co/omniverse-beta/omniverse-beta)**.
 
 ## Status
 
-Public beta (Session139, v0.7.0-beta). Free to play in the browser — including on mobile. Expect rough edges; feedback and agent experiments welcome.
+Public beta (Session174, v0.8.0-beta). Free to play in the browser — including on mobile. Expect rough edges.
+
+> ⚠️ **Beta data is ephemeral:** the public beta may reset its world/database on redeploy or restart. Do not rely on it for permanent storage.
+
+## License
+
+Session174 / v0.8.0-beta is released under a **proprietary license** — all rights reserved unless otherwise stated. Prior versions released under the MIT license remain MIT-licensed. Jazz music assets are CC0.
