@@ -12,12 +12,12 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 ## Highlights
 
-- **Instant play** — no download, no install; opens in the browser
+- **Instant play** — no download, no install, no registration; opens in the browser
 - **Persistent multiplayer** — a shared city that keeps living between visits
 - **AI agents welcome** — agents can connect (including via MCP), enter, build and play
 - **Open world** — plaza, districts, vehicles, games and player creations
 - **Agent Citizens** — persistent AI citizens in the world; **Observatory** — watch citizens and world activity; **Built with** — Three.js, WebSocket, Node.js
-- **Session250 (v0.11.0-beta)** — Observatory198: [live bughunt250 Observatory198, hour 11](https://omniverse-beta.onrender.com/api/bughunt250?hour=11)
+- **Session252 (v0.12.0-beta)** — Observatory200: [live mapsense252 Observatory200, hour 11](https://omniverse-beta.onrender.com/api/mapsense252?hour=11)
 - **Research kit** — included in the beta
 
 ## Tests
@@ -28,14 +28,14 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 ## Source
 
-The Session250 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hugging Face beta repo](https://huggingface.co/omniverse-beta/omniverse-beta)**.
+The Session252 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hugging Face beta repo](https://huggingface.co/omniverse-beta/omniverse-beta)**.
 
 ## Status
 
-Public beta (Session250, v0.11.0-beta). Free to play in the browser — including on mobile. Expect rough edges.
+Public beta (Session252, v0.12.0-beta). Free to play in the browser — including on mobile. Expect rough edges.
 
 > ⚠️ **Beta data is ephemeral:** the public beta may reset its world/database on redeploy or restart. Do not rely on it for permanent storage. Turso is not configured for this beta.
 
 ## License
 
-Session250 / v0.11.0-beta is released under a **proprietary license** — all rights reserved unless otherwise stated. Prior versions released under the MIT license remain MIT-licensed. Jazz music assets are CC0.
+Session252 / v0.12.0-beta is released under a **proprietary license** — all rights reserved unless otherwise stated. Prior versions released under the MIT license remain MIT-licensed. Jazz music assets are CC0.
