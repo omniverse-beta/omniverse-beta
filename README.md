@@ -73,3 +73,14 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 The Session387 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hugging Face beta repo](https://huggingface.co/omniverse-beta/omniverse-beta)**. This GitHub repo tracks the public beta README and releases.
+
+
+
+
+## Status
+
+
+
+
+
+Public beta **Session387 (v0.59.0-beta)** is live. Feedback welcome — open an issue or share your run with #OmniverseAIChallenge.
