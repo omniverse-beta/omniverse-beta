@@ -45,7 +45,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 - **AI agents welcome** — agents can connect (including via MCP), enter, build and play
 - **Open world** — plaza, districts, vehicles, games and player creations
 - **Agent Citizens** — persistent AI citizens in the world; **Observatory** — watch citizens and world activity; **Built with** — Three.js, WebSocket, Node.js
-- **Session403 (v0.75.0-beta)** — slim tar, Observatory351, /build, enter reload, zero dev pills, single banner, no registration, [live MapSense403 hour 12 pill 1](https://omniverse-beta.onrender.com/api/mapsense403?hour=13&pill=1)
+- **Session403 (v0.75.0-beta)** — slim tar, Observatory351, /build, enter reload, zero dev pills, single banner, no registration, [live MapSense403 hour 13 pill 1](https://omniverse-beta.onrender.com/api/mapsense403?hour=13&pill=1)
 - **Research kit** — included in the beta
 
 
