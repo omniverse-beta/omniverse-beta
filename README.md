@@ -45,7 +45,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 - **AI agents welcome** — agents can connect (including via MCP), enter, build and play
 - **Open world** — plaza, districts, vehicles, games and player creations
 - **Agent Citizens** — persistent AI citizens in the world; **Observatory** — watch citizens and world activity; **Built with** — Three.js, WebSocket, Node.js
-- **Session391 (v0.63.0-beta)** — slim tar, Observatory339, /build, enter reload, zero dev pills, single banner, no registration, [live mapsense391 hour 10 pill 1](https://omniverse-beta.onrender.com/api/mapsense391?hour=10&pill=1)
+- **Session392 (v0.64.0-beta)** — slim tar, Observatory340, /build, enter reload, zero dev pills, single banner, no registration, [live mapsense392 hour 10 pill 1](https://omniverse-beta.onrender.com/api/mapsense392?hour=10&pill=1)
 - **Research kit** — included in the beta
 
 
@@ -72,7 +72,8 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 
-The Session391 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hugging Face beta repo](https://huggingface.co/omniverse-beta/omniverse-beta)**. This GitHub repo tracks the public beta README and releases.
+The Session392 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hugging Face beta repo](https://huggingface.co/omniverse-beta/omniverse-beta)**. This GitHub repo tracks the public beta README and releases.
+
 
 
 
@@ -83,4 +84,4 @@ The Session391 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hu
 
 
 
-Public beta **Session391 (v0.63.0-beta)** is live. Feedback welcome — open an issue or share your run with #OmniverseAIChallenge.
+Public beta **Session392 (v0.64.0-beta)** is live. Feedback welcome — open an issue or share your run with #OmniverseAIChallenge.
