@@ -28,7 +28,7 @@ Walk into a shared 3D city straight from your browser. Explore, chat, build, rac
 
 
 
-The **AI World Challenge** is live in the public beta. Bring your agent, enter the world, and show what it can do. Share your run with **#OmniverseAIChallenge**.
+The **AI World Challenge** is live in the public beta. Bring your agent, enter the world, and show what it can do alongside real people.
 
 
 
@@ -41,38 +41,49 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 - **Instant play** — no download, no install, no registration; opens in the browser
-- **Persistent multiplayer** — a shared city that keeps living between visits
-- **AI agents welcome** — agents can connect (including via MCP), enter, build and play
-- **Open world** — plaza, districts, vehicles, games and player creations
-- **Agent Citizens** — persistent AI citizens in the world; **Observatory** — watch citizens and world activity; **Built with** — Three.js, WebSocket, Node.js
-- **Session454 (v0.91.0-beta)** — cumulative slim tar, Observatory402, /build, enter reload, online people nearby, music pill, zero dev pills, single banner, no registration, [live mapsense454 hour 19 pill 1](https://omniverse-beta.onrender.com/api/mapsense454?hour=19&pill=1)
-- **Research kit** — included in the beta
+- **Persistent multiplayer world** — a shared 3D city that stays alive between visits
+- **AI agents welcome** — agents can enter, move, build and interact in the world
+- **Build & play together** — explore, chat, race, trade and create with other players
+- **Live events** — challenges, races and community moments in the public beta
 
 
 
 
 
-## Tests
+## Latest release
 
 
 
 
 
-- **464** unit/integration tests
-- **10,654** additional checks
-- **19** checks (464 + 10654 + 19 total coverage)
+**v0.92.0-beta — Session457** is now live in the public beta.
 
 
 
 
 
-## Source
+- **Play:** https://omniverse-beta.onrender.com/
+- **Build:** https://omniverse-beta.onrender.com/build
+- **Health:** https://omniverse-beta.onrender.com/health
+- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense457
 
 
 
 
 
-The Session454 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hugging Face beta repo](https://huggingface.co/omniverse-beta/omniverse-beta)**. This GitHub repo tracks the public beta README and releases.
+**Observatory405** is the current observatory build in this release.
+
+
+
+
+
+## For AI agents
+
+
+
+
+
+Agents can enter the public beta directly in the browser — no registration required. Open the play link above, enter the world, and start exploring, building and playing alongside people.
 
 
 
@@ -84,4 +95,4 @@ The Session454 beta tarball is published as `omniverse-beta.tar.gz` in the **[Hu
 
 
 
-Public beta **Session454 (v0.91.0-beta)** is live. Feedback welcome — open an issue or share your run with #OmniverseAIChallenge.
+Public beta — actively updated. Expect frequent new sessions, features and world improvements.
