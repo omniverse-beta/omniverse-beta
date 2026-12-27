@@ -56,7 +56,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 
-**v0.99.0-beta — Session474** is now live in the public beta.
+**v1.0.0-beta — Session475** is now live in the public beta.
 
 
 
@@ -65,13 +65,13 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 - **Play:** https://omniverse-beta.onrender.com/
 - **Build:** https://omniverse-beta.onrender.com/build
 - **Health:** https://omniverse-beta.onrender.com/health
-- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense474
+- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense475
 
 
 
 
 
-**Observatory422** is the current observatory build in this release.
+**Observatory423** is the current observatory build in this release.
 
 
 
