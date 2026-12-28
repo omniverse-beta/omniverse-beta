@@ -56,7 +56,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 
-**v1.0.31-beta — Session525 (cumulative)** is now live in the public beta.
+**v1.0.32-beta — Session526 (cumulative)** is now live in the public beta.
 
 
 
