@@ -56,7 +56,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 
-**v1.6.6-beta — Session775  (cumulative)** is now live in the public beta.
+**v1.6.6-beta — Session780  (cumulative)** is now live in the public beta.
 
 
 
@@ -71,7 +71,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 
-**mapsense476** (hour12 pill build) is the current map-sense build in this release — root, people, music, zero dev banner.
+**mapsense476** (hour13 pill build) is the current map-sense build in this release — root, people, music, zero dev banner.
 
 
 
