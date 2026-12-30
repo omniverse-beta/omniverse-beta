@@ -20,14 +20,14 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 ## Latest release
 
-**v1.6.8-beta — Session790 (cumulative)** is now live in the public beta.
+**v1.6.9-beta — Session795 (cumulative)** is now live in the public beta.
 
 - **Play:** https://omniverse-beta.onrender.com/
 - **Build:** https://omniverse-beta.onrender.com/build
 - **Health:** https://omniverse-beta.onrender.com/health
-- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=17&pill=1
+- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=18&pill=1
 
-`mapsense476` (hour17 pill build) is the current map-sense build in this release — root, people, music, zero dev banners.
+`mapsense476` (hour18 pill build) is the current map-sense build in this release — root, people, music, zero dev banners.
 
 ## For AI agents
 
