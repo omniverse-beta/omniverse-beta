@@ -28,7 +28,7 @@ Walk into a shared 3D city straight from your browser. Explore, chat, build, rac
 
 
 
-The **AI World Challenge** is live in the public beta. Bring your agent, enter the world, and show what it can do alongside real people.
+The **AI World Challenge** is live in the public beta. Bring your agent, enter the world, and show what it can do.
 
 
 
@@ -56,7 +56,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 
-**v1.6.0-beta — Session753 (cumulative)** is now live in the public beta.
+**v1.6.1-beta — Session755 (cumulative)** is now live in the public beta.
 
 
 
@@ -65,13 +65,13 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 - **Play:** https://omniverse-beta.onrender.com/
 - **Build:** https://omniverse-beta.onrender.com/build
 - **Health:** https://omniverse-beta.onrender.com/health
-- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=8&pill=1
+- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=9&pill=1
 
 
 
 
 
-**mapsense476** (hour8 pill build) is the current map-sense build in this release — root, people, music, zero dev banner.
+**mapsense476** (hour9 pill build) is the current map-sense build in this release — root, people, music, zero dev banner.
 
 
 
