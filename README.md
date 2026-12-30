@@ -71,7 +71,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 
-**mapsense476** (hour11 pill build) is the current map-sense build in this release — root, people, music, zero dev banner.
+**mapsense476** (hour12 pill build) is the current map-sense build in this release — root, people, music, zero dev banner.
 
 
 
