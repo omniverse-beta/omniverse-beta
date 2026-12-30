@@ -56,7 +56,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 
 
-**v1.6.5-beta — Session775  (cumulative)** is now live in the public beta.
+**v1.6.6-beta — Session775  (cumulative)** is now live in the public beta.
 
 
 
@@ -65,7 +65,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 - **Play:** https://omniverse-beta.onrender.com/
 - **Build:** https://omniverse-beta.onrender.com/build
 - **Health:** https://omniverse-beta.onrender.com/health
-- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=12&pill=1
+- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=13&pill=1
 
 
 
