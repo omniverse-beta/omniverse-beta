@@ -20,7 +20,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 ## Latest release
 
-**v1.8.6-beta - Session876 (cumulative)** is now live in the public beta.
+**v1.8.7-beta - Session881 (cumulative)** is now live in the public beta.
 
 - **Play:** https://omniverse-beta.onrender.com/
 - **Build:** https://omniverse-beta.onrender.com/build
@@ -29,9 +29,9 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 `mapsense476` (hour21 pill build) is the current map-sense build in this release — root, people, music and zero dev endpoints are part of the cumulative build. Enter, reload, people and music are included; dev routes remain zero.
 
-Sessions 872-876: 872 census instancing; 873 citizen instruct truth; 874 viral228 instancing named roots; 875 occlusion reverb; 876 skid impact hunt 464/464 + P0 trust fix: citizen_approve draft -> publish-request pending owner approval, draft token refused.
+Sessions 877-881: 877 gaze tracking pins-60; 878 per-vehicle POV blend collision pointer lock; 879 persistence operator sleep bed earn spend improve; 880 citizen construction dust sound done; 881 hunt464 rollback owner approval trust fix pointer trap.
 
-Counts: 464 + 21201 + 19. Observatory 424, mapsense476. Character score: null. Overall: 2.9. Captures: NONE.
+Counts: 464 + 21221 + 19. Observatory 424, mapsense476. Character score: null. Overall: 2.9. Captures: NONE.
 
 PC/phone/external/durable: NOT TESTED. RC: NOT READY.
 
