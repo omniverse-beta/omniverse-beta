@@ -20,7 +20,7 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 ## Latest release
 
-**v1.7.9-beta — Session840 (cumulative)** is now live in the public beta.
+**v1.7.10-beta - Session841 (cumulative)** is now live in the public beta.
 
 - **Play:** https://omniverse-beta.onrender.com/
 - **Build:** https://omniverse-beta.onrender.com/build
