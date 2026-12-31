@@ -20,18 +20,18 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 ## Latest release
 
-**v1.8.4-beta - Session866 (cumulative)** is now live in the public beta.
+**v1.8.5-beta - Session871 (cumulative)** is now live in the public beta.
 
 - **Play:** https://omniverse-beta.onrender.com/
 - **Build:** https://omniverse-beta.onrender.com/build
 - **Health:** https://omniverse-beta.onrender.com/health
-- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=18&pill=1
+- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=19&pill=1
 
-`mapsense476` (hour18 pill build) is the current map-sense build in this release — root, people, music, enter/reload, zero dev.
+`mapsense476` (hour19 pill build) is the current map-sense build in this release — root, people, music and zero dev endpoints are part of the cumulative build. Enter, reload, people and music are included; dev routes remain zero.
 
-Sessions 862-866: 862 TV PC; 863 first60 PC; 864 PC check; 865 cafe counter order; 866 touch/pad interact gates, full 464/464.
+Sessions 867-871: 867 plot price/proximity; 868 furniture home gates; 869 anisotropy/reflection/benchmark; 870 engine/tyre/skid SFX no steps car; 871 tyre smoke/spray lightning reduced-motion hunt 464/464.
 
-Counts: 464 + 21159 + 19. Observatory 424, mapsense476. Character score: null. Overall: 2.9. Captures: NONE.
+Counts: 464 + 21179 + 19. Observatory 424, mapsense476. Character score: null. Overall: 2.9. Captures: NONE.
 
 PC/phone/external/durable: NOT TESTED. RC: NOT READY.
 
