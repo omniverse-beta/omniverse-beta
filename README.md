@@ -20,18 +20,18 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 ## Latest release
 
-**v1.8.5-beta - Session871 (cumulative)** is now live in the public beta.
+**v1.8.6-beta - Session876 (cumulative)** is now live in the public beta.
 
 - **Play:** https://omniverse-beta.onrender.com/
 - **Build:** https://omniverse-beta.onrender.com/build
 - **Health:** https://omniverse-beta.onrender.com/health
-- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=19&pill=1
+- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=21&pill=1
 
-`mapsense476` (hour19 pill build) is the current map-sense build in this release — root, people, music and zero dev endpoints are part of the cumulative build. Enter, reload, people and music are included; dev routes remain zero.
+`mapsense476` (hour21 pill build) is the current map-sense build in this release — root, people, music and zero dev endpoints are part of the cumulative build. Enter, reload, people and music are included; dev routes remain zero.
 
-Sessions 867-871: 867 plot price/proximity; 868 furniture home gates; 869 anisotropy/reflection/benchmark; 870 engine/tyre/skid SFX no steps car; 871 tyre smoke/spray lightning reduced-motion hunt 464/464.
+Sessions 872-876: 872 census instancing; 873 citizen instruct truth; 874 viral228 instancing named roots; 875 occlusion reverb; 876 skid impact hunt 464/464 + P0 trust fix: citizen_approve draft -> publish-request pending owner approval, draft token refused.
 
-Counts: 464 + 21179 + 19. Observatory 424, mapsense476. Character score: null. Overall: 2.9. Captures: NONE.
+Counts: 464 + 21201 + 19. Observatory 424, mapsense476. Character score: null. Overall: 2.9. Captures: NONE.
 
 PC/phone/external/durable: NOT TESTED. RC: NOT READY.
 
