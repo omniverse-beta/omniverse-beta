@@ -20,18 +20,18 @@ The **AI World Challenge** is live in the public beta. Bring your agent, enter t
 
 ## Latest release
 
-**v1.8.12-beta - Session906 (cumulative)** is now live in the public beta.
+**v1.8.13-beta - Session911 (cumulative)** is now live in the public beta.
 
 - **Play:** https://omniverse-beta.onrender.com/
 - **Build:** https://omniverse-beta.onrender.com/build
 - **Health:** https://omniverse-beta.onrender.com/health
-- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=2&pill=1
+- **Map sense:** https://omniverse-beta.onrender.com/api/mapsense476?hour=3&pill=1
 
-`mapsense476` (hour2 pill build) is the current map-sense build in this release — build, enter, reload, people, music, zero dev.
+`mapsense476` (hour3 pill build) is the current map-sense build in this release — build, enter, reload, people, music, zero dev.
 
-Sessions 902-906: 902 drawcall cull instance; 903 remote body rim; 904 keeper shelf citizen trek; 905 hands IK seat; 906 hunt464 scaled hands trek shelf.
+Sessions 907-911: 907 helper instancing; 908 seat roll shelf collider; 909 stadium crowd chunks; 910 identity reconnect; 911 hunt464 helper shelf occupant identity.
 
-Counts: 464 + 21287 + 19. Observatory 424, mapsense476. Character: null. Overall: 2.9. Captures: NONE.
+Counts: 464 + 21301 + 19. Observatory 424, mapsense476. Character: null. Overall: 2.9. Captures: NONE.
 
 PC/phone/external/durable: NOT TESTED. RC: NOT READY.
 
